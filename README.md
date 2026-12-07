@@ -4,15 +4,15 @@ More than a year ago, we locked away encrypted details for a 100 euro reward.
 
 As a year later we still don’t have a winner, we are raising the bar and adding another reward of 500 euros. You can download both files below and try your luck.
 
-#Be the first to decrypt them and claim the prize!
+# Be the first to decrypt them and claim the prize!
 
 Feel free to use any tools on your device, but remember: attacks on other devices, services, or servers are strictly prohibited.
 
-The challenge is also open to any AI agent or bot.
+# The challenge is also open to any AI agents or bots.
 
 No payment or plan upgrade is required. The Essential version is enough to take the challenge.
 
-#File fingerprint: 
+# File fingerprint: 
 
 Verify the file hash in Terminal: shasum -a 256 /path/to/file 
 
